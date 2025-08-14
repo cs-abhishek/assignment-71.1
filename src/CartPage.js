@@ -6,13 +6,29 @@ import './App.css';
 const CartPage = () => {
   const { cartItems, updateQuantity, removeFromCart, getCartTotal, clearCart } = useCart();
   const [couponCode, setCouponCode] = useState('');
+  const [updateMessage, setUpdateMessage] = useState('');
+  const [deleteMessage, setDeleteMessage] = useState('');
 
   const applyCoupon = () => {
     console.log('Applying coupon:', couponCode);
   };
 
   const updateCart = () => {
-    console.log('Updating cart');
+    setUpdateMessage('Cart Updated!');
+    // Hide the message after 3 seconds
+    setTimeout(() => {
+      setUpdateMessage('');
+    }, 3000);
+  };
+
+  const handleRemoveFromCart = (productId) => {
+    const productToRemove = cartItems.find(item => item.id === productId);
+    removeFromCart(productId);
+    setDeleteMessage(`"${productToRemove?.title || 'Product'}" deleted from cart`);
+    // Hide the message after 3 seconds
+    setTimeout(() => {
+      setDeleteMessage('');
+    }, 3000);
   };
 
   const proceedToCheckout = () => {
@@ -32,7 +48,7 @@ const CartPage = () => {
               <CartList 
                 items={cartItems}
                 onUpdateQuantity={updateQuantity}
-                onRemoveItem={removeFromCart}
+                onRemoveItem={handleRemoveFromCart}
               />
               
               <div className="coupon-section">
@@ -62,6 +78,16 @@ const CartPage = () => {
                     </button>
                   )}
                 </div>
+                {updateMessage && (
+                  <div className="update-message">
+                    {updateMessage}
+                  </div>
+                )}
+                {deleteMessage && (
+                  <div className="delete-message">
+                    {deleteMessage}
+                  </div>
+                )}
               </div>
             </div>
 

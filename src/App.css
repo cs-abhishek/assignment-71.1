@@ -366,21 +366,23 @@ body {
   background: #f8f9fa;
   border: 1px solid #dee2e6;
   border-radius: 50%;
-  width: 30px;
-  height: 30px;
+  width: 35px;
+  height: 35px;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  color: #6c757d;
-  font-size: 18px;
+  color: #dc3545;
+  font-size: 16px;
   line-height: 1;
   transition: all 0.2s ease;
 }
 
 .remove-btn:hover {
-  background: #e9ecef;
-  color: #495057;
+  background: #fff5f5;
+  border-color: #dc3545;
+  color: #dc3545;
+  transform: scale(1.1);
 }
 
 .cart-row .product-info {
@@ -498,6 +500,111 @@ body {
 
 .update-cart-btn:hover {
   background: #ffb3b3;
+}
+
+/* Update Message */
+.update-message {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 4px;
+  margin-top: 10px;
+  font-weight: 600;
+  text-align: center;
+  animation: fadeIn 0.5s ease-in;
+}
+
+/* Delete Message */
+.delete-message {
+  background-color: #ff6b6b;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 4px;
+  margin-top: 10px;
+  font-weight: 600;
+  text-align: center;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Delete Confirmation Modal */
+.delete-confirmation-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease-in;
+}
+
+.delete-confirmation-modal {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  animation: fadeIn 0.3s ease-in;
+}
+
+.delete-confirmation-modal h3 {
+  margin: 0 0 15px 0;
+  color: #dc3545;
+  font-size: 24px;
+}
+
+.delete-confirmation-modal p {
+  margin: 0 0 25px 0;
+  color: #666;
+  line-height: 1.5;
+}
+
+.delete-confirmation-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.confirm-delete-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-size: 14px;
+}
+
+.confirm-delete-btn:hover {
+  background: #c82333;
+}
+
+.cancel-delete-btn {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-size: 14px;
+}
+
+.cancel-delete-btn:hover {
+  background: #5a6268;
 }
 
 /* Cart Totals */

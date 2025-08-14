@@ -1,4 +1,4 @@
-/* Auth.css - Matching the exact design from the provided image */
+
 
 .auth-container {
   min-height: 100vh;
@@ -200,4 +200,35 @@
     width: 14px;
     height: 14px;
   }
+}
+
+/* Error message styling for Formik validation */
+.error-message {
+  color: #ff6b6b;
+  font-size: 12px;
+  margin-top: 5px;
+  padding-left: 5px;
+  font-weight: 500;
+}
+
+/* Success message styling */
+.success-message {
+  color: #4CAF50;
+  font-size: 12px;
+  margin-top: 5px;
+  padding-left: 5px;
+  font-weight: 500;
+}
+
+/* Enhanced input styling when there's an error */
+.auth-input.error {
+  border-color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.1);
+}
+
+/* Disabled button styling */
+.auth-button:disabled {
+  background: rgba(255, 255, 255, 0.3);
+  cursor: not-allowed;
+  opacity: 0.7;
 }

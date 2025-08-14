@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { getProductList } from './api';
-import Loading from './Loading';
+import Loading from './Loading.jsx';
 import './App.css';
 
 const ProductList = () => {

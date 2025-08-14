@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { getProduct } from './api';
-import ProductDetails from './ProductDetails';
-import Loading from './Loading';
+import ProductDetails from './ProductDetails.jsx';
+import Loading from './Loading.jsx';
 
 const ProductDetailPage = () => {
   const { id } = useParams();

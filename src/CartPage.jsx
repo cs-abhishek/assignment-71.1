@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { useCart } from './CartContext';
-import CartList from './CartList';
+import { useCart } from './CartContext.jsx';
+import CartList from './CartList.jsx';
 import './App.css';
 
 const CartPage = () => {

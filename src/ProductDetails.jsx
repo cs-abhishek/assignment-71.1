@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { HiArrowNarrowLeft, HiArrowNarrowRight } from "react-icons/hi";
-import { useCart } from './CartContext';
+import { useCart } from './CartContext.jsx';
 import './ProductDetails.css';
 
 const ProductDetails = ({ product, onBack }) => {

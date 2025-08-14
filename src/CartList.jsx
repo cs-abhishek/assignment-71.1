@@ -1,5 +1,5 @@
 import React from 'react';
-import CartRow from './CartRow';
+import CartRow from './CartRow.jsx';
 
 const CartList = ({ items, onUpdateQuantity, onRemoveItem }) => {
   if (!items || items.length === 0) {

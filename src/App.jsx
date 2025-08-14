@@ -1,14 +1,14 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import './App.css';
-import { CartProvider } from './CartContext';
-import Layout from './Layout';
-import ProductList from './ProductList';
-import ProductDetailPage from './ProductDetailPage';
-import CartPage from './CartPage';
-import Login from './Login';
-import SignUp from './SignUp';
-import ForgotPassword from './ForgotPassword';
+import { CartProvider } from './CartContext.jsx';
+import Layout from './Layout.jsx';
+import ProductList from './ProductList.jsx';
+import ProductDetailPage from './ProductDetailPage.jsx';
+import CartPage from './CartPage.jsx';
+import Login from './Login.jsx';
+import SignUp from './SignUp.jsx';
+import ForgotPassword from './ForgotPassword.jsx';
 
 const App = () => {
   return (

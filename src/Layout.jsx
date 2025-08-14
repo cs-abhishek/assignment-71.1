@@ -1,7 +1,7 @@
 import React from 'react';
 import { Outlet, Link } from 'react-router-dom';
 import { FiShoppingCart } from "react-icons/fi";
-import { useCart } from './CartContext';
+import { useCart } from './CartContext.jsx';
 
 const Layout = () => {
   const { getCartItemsCount } = useCart();
